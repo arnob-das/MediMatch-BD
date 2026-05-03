@@ -1,3 +1,18 @@
+---
+title: MediMatch BD
+emoji: 💊
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: "1.35.0"
+python_version: "3.11"
+app_file: app.py
+pinned: false
+---
+
+
+
+
 # MediMatch BD — Medicine Alternative Finder
 
 A fast, data-driven web app that helps people in Bangladesh find cheaper alternatives for any medicine and explore generic equivalents. Built entirely with Python, Pandas, and Streamlit.
